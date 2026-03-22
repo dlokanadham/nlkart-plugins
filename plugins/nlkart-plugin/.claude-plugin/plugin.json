@@ -1,0 +1,13 @@
+{
+  "name": "nlkart-plugin",
+  "description": "Skills, agents, and hooks for the nlkart e-commerce platform",
+  "version": "1.0.0",
+  "author": {
+    "name": "dlokanadham",
+    "url": "https://github.com/dlokanadham"
+  },
+  "homepage": "https://github.com/dlokanadham/nlkart-plugins",
+  "repository": "https://github.com/dlokanadham/nlkart-plugins",
+  "license": "MIT",
+  "keywords": ["ecommerce", "flask", "react", "nlkart"]
+}

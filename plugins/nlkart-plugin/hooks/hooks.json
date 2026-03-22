@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "if echo \"$CLAUDE_TOOL_ARG_file_path\" | grep -q '\\.py$'; then python -m ruff check \"$CLAUDE_TOOL_ARG_file_path\" --fix 2>&1; RESULT=$?; if [ $RESULT -ne 0 ]; then echo 'LINT ERRORS: Please fix the above issues' >&2; exit 2; fi; exit 0; else exit 0; fi"
+          }
+        ]
+      }
+    ]
+  }
+}

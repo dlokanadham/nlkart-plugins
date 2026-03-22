@@ -1,0 +1,17 @@
+{
+  "name": "nlkart-plugins",
+  "owner": {
+    "name": "dlokanadham"
+  },
+  "metadata": {
+    "description": "nlkart e-commerce Claude Code plugins"
+  },
+  "plugins": [
+    {
+      "name": "nlkart-plugin",
+      "source": "./plugins/nlkart-plugin",
+      "description": "Shared skills, agents, and hooks for nlkart e-commerce platform",
+      "version": "1.0.0"
+    }
+  ]
+}
